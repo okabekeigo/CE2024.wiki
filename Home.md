@@ -1,1 +1,1 @@
-初期構想
+[初期構想](https://github.com/okabekeigo/CE2024/wiki/%E5%88%9D%E6%9C%9F%E6%A7%8B%E6%83%B3)
